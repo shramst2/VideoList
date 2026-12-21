@@ -33,10 +33,6 @@ const BLOGGERS = [
     subs: 10000000, site: "https://vdud.com", channel: "https://www.youtube.com/@vdud", tags: ["интервью", "документалистика"], color: "#f4a261"
   },
   {
-    name: "BadComedian", niche: "Юмор", desc: "Евгений Баженов: обзоры на российские фильмы с сарказмом и монтажом.",
-    subs: 8000000, site: "https://badcomedian.ru", channel: "https://www.youtube.com/@BadComedian", tags: ["обзоры", "кино"], color: "#6c757d"
-  },
-  {
     name: "Ай, Как Просто!", niche: "Юмор", desc: "Стас: видео, разборы и документальные проекты на видеохостинге Сасфликс.",
     subs: 12000000, site: "https://sasflix.ru", channel: "https://www.youtube.com/@aikakprosto", tags: ["лайфхаки", "скетчи"], color: "#6c757d"
   },
