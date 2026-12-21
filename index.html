@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог видеоблогеров</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>Каталог видеоблогеров</h1>
+        <p class="sub">Ссылки на сайты и каналы тех, кто выкладывает видео</p>
+      </div>
+    </div>
+    <div class="stats">
+      <span id="statTotal">0</span> блогеров
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="controls">
+    <input id="search" type="search" placeholder="Поиск по имени, тематике, описанию…" autocomplete="off">
+    <select id="sort">
+      <option value="subs">По подписчикам</option>
+      <option value="name">По имени</option>
+      <option value="new">Сначала новые</option>
+    </select>
+    <button id="openForm" class="btn primary">+ Добавить блогера</button>
+  </section>
+  <nav id="filters" class="filters"></nav>
+  <section id="grid" class="grid"></section>
+  <p id="empty" class="empty" hidden>Ничего не найдено.</p>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <button id="closeForm" class="close" aria-label="Закрыть">×</button>
+    <h2>Добавить блогера</h2>
+    <form id="addForm">
+      <label>Имя* <input name="name" required></label>
+      <label>Тематика <input name="niche" placeholder="игры, наука, влоги…"></label>
+      <label>Описание <textarea name="desc" rows="3"></textarea></label>
+      <label>Подписчики <input name="subs" type="number" min="0" placeholder="1000000"></label>
+      <label>Ссылка на сайт <input name="site" placeholder="https://…"></label>
+      <label>Ссылка на канал <input name="channel" placeholder="https://…"></label>
+      <label>Теги (через запятую) <input name="tags" placeholder="игры, челленджи"></label>
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Сохранить</button>
+        <button type="button" id="cancelForm" class="btn">Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer class="wrap foot">
+  <p>Каталог открытый: данные хранятся в браузере. Ссылки ведут на внешние сайты и каналы.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
