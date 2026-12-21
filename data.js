@@ -37,8 +37,8 @@ const BLOGGERS = [
     subs: 8000000, site: "https://badcomedian.ru", channel: "https://www.youtube.com/@BadComedian", tags: ["обзоры", "кино"], color: "#6c757d"
   },
   {
-    name: "Ай, Как Просто!", niche: "Юмор", desc: "Стас: короткие смешные видео, DIY-лайфхаки и скетчи.",
-    subs: 12000000, site: "https://aikakprosto.ru", channel: "https://www.youtube.com/@aikakprosto", tags: ["лайфхаки", "скетчи"], color: "#6c757d"
+    name: "Ай, Как Просто!", niche: "Юмор", desc: "Стас: видео, разборы и документальные проекты на видеохостинге Сасфликс.",
+    subs: 12000000, site: "https://sasflix.ru", channel: "https://www.youtube.com/@aikakprosto", tags: ["лайфхаки", "скетчи"], color: "#6c757d"
   },
   {
     name: "Джо Роган", niche: "Подкасты", desc: "Джо Роган: подкасты на темы спорта, UFC, здоровья и общества.",
